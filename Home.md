@@ -1,0 +1,7 @@
+//Welcome to the hello-world //
+
+#include<stdio.h>
+main()
+{
+     printf("hello world");
+}
